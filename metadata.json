@@ -1,0 +1,6 @@
+{
+  "name": "PR Crisis Monitor",
+  "description": "Dashboard pemantauan sentimen dan manajemen respons krisis Public Relations — Studi Kasus Ria Ricis (Isu Karhutla).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
